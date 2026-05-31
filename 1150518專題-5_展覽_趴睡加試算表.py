@@ -30,7 +30,7 @@ def upload_to_google_sheets(summary_data):
 # --- 設定區 ---
 model_path = 'pose_landmarker_heavy.task' 
 THRESHOLD_RATIO = 0.45    
-WARNING_SEC = 3.0         
+WARNING_SEC = 2.0         
 bad_start_time = None     
 last_sound_time = 0       
 
